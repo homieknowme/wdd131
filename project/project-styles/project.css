@@ -1,0 +1,428 @@
+:root {
+    --primary-color: #253B35;
+    --secondary-color: #F4EBDD;
+    --accent-color: #C47A45;
+    --text-color: #333333;
+
+    --heading-font: "Merriweather", serif;
+    --body-font: "Lato", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+a {
+    color: var(--accent-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+nav {
+    display: none;
+}
+
+nav.open {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 0.5rem 0;
+}
+
+nav a {
+    display: block;
+    color: var(--secondary-color);
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.menu-button {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    padding: 0.6rem 1rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.welcome-content {
+    text-align: center;
+}
+
+.welcome-content h2 {
+    margin-top: 0;
+}
+
+.featured-game {
+    width: 100%;
+    min-height: 220px;
+    background-color: #fffaf2;
+    border: 1px solid #d8cdbb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    padding: 0.7rem 1.2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.category-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.category-card {
+    background-color: #fffaf2;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #d8cdbb;
+}
+
+.category-card h3 {
+    margin-top: 0;
+}
+
+
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+footer a {
+    color: var(--secondary-color);
+}
+
+footer a:hover {
+    color: var(--accent-color);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.favorites {
+    background-color: #fffaf2;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+}
+
+.favorites h2 {
+    text-align: center;
+}
+
+.favorite-button {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 5px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.favorite-button:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+#favorite-list {
+    list-style: none;
+    padding: 0;
+}
+
+.game-section {
+    margin-top: 2rem;
+}
+
+.game-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.game-card {
+    background-color: #fffaf2;
+    border: 1px solid #d8cdbb;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: #fffaf2;
+    display: block;
+}
+
+.game-info {
+    padding: 1.5rem;
+}
+
+.game-info h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.game-info p {
+    margin: 0.5rem 0;
+}
+
+@media screen and (min-width: 700px) {
+
+    header {
+        padding: 1rem 2rem;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 1rem;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    .welcome {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+
+    .welcome-content,
+    .featured-game {
+        flex: 1;
+    }
+
+    .welcome-content {
+        text-align: left;
+    }
+
+    .featured-game {
+        min-height: 300px;
+    }
+
+    .category-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .game-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.category-welcome {
+    justify-content: center;
+}
+
+.category-welcome .welcome-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.suggestion-section {
+    background-color: var(--secondary-color);
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 700px;
+    border-radius: 8px;
+}
+
+.suggestion-section h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.suggestion-section p {
+    text-align: center;
+}
+
+.suggestion-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.suggestion-section label {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.suggestion-section input,
+.suggestion-section select,
+.suggestion-section textarea {
+    padding: 0.7rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.suggestion-section button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.suggestion-section button:hover {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.confirmation {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--secondary-color);
+}
+
+.confirmation h1 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.confirmation p {
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}

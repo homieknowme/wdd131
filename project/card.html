@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore card games at The Game Table.">
+    <link rel="icon" href="project-images/project.ico" type="image/x-icon">
+    <meta name="author" content="Thomas Hansel">
+    <title>The Game Table | Card Games</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="project-styles/project.css">
+    <script src="project-scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Game Table</h1>
+
+        <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="primary-nav">
+            Menu
+        </button>
+
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="project-index.html">Home</a></li>
+                <li><a href="board.html">Board Games</a></li>
+                <li><a href="card.html" aria-current="page">Card Games</a></li>
+                <li><a href="ttrpg.html">TTRPGs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome category-welcome">
+            <div class="welcome-content">
+                <h2>Welcome to Card Games!</h2>
+                <p>
+                    Card games are generally played using a deck of cards.
+                    Players use the cards in their hands to complete
+                    different objectives, such as discarding all their
+                    cards, collecting certain cards, creating matching
+                    sets, or winning rounds. Card games can be played
+                    with just a few people or in larger groups, and
+                    offer a wide variety of challenges and strategies.
+                </p>
+            </div>
+        </section>
+
+        <section class="game-section">
+            <h2>Explore Card Games</h2>
+
+            <div class="game-grid">
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/Uno.webp" alt="Uno card game" loading="lazy"></div>
+                    <div class="game-info">
+                        <h3>Uno</h3>
+                        <p>
+                            Match cards by color or number while using special action
+                            cards to change the game. Be the first player to get rid
+                            of all your cards, but don't forget to yell UNO when you
+                            have one card left!
+                        </p>
+                        <p><strong>Players:</strong> 2–10</p>
+                        <p><strong>Playtime:</strong> Quick to Moderate</p>
+                        <button class="favorite-button" data-game="Uno">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/phase10.webp" alt="Phase 10 card game"
+                            loading="lazy"></div>
+                    <div class="game-info">
+                        <h3>Phase 10</h3>
+                        <p>
+                            Race against other players to complete ten different phases.
+                            Each phase requires collecting specific combinations of
+                            cards, such as sets of matching numbers or runs of
+                            consecutive numbers. The first player to complete all ten
+                            phases wins!
+                        </p>
+                        <p><strong>Players:</strong> 2–6</p>
+                        <p><strong>Playtime:</strong> Moderate</p>
+                        <button class="favorite-button" data-game="Phase 10">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/poker.webp" alt="Poker card game" loading="lazy">
+                    </div>
+                    <div class="game-info">
+                        <h3>Poker</h3>
+                        <p>
+                            Use a combination of strategy, skill, and luck to compete
+                            against other players. Build the strongest hand possible
+                            using your cards and decide when to bet, raise, or fold.
+                            The goal is to win chips by having the best hand or
+                            convincing others to fold.
+                        </p>
+                        <p><strong>Players:</strong> 2–10</p>
+                        <p><strong>Playtime:</strong> Moderate</p>
+                        <button class="favorite-button" data-game="Poker">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+
+        <section class="favorites">
+            <h2>Your Favorite Games</h2>
+            <p>Games you choose as favorites will appear here.</p>
+            <ul id="favorite-list">
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span>
+            Thomas Hansel | Kansas
+        </p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

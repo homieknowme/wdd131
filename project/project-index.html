@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover board games, card games, and tabletop roleplaying games at The Game Table.">
+    <link rel="icon" href="project-images/project.ico" type="image/x-icon">
+    <meta name="author" content="Thomas Hansel">
+    <title>The Game Table | Home</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="project-styles/project.css">
+    <script src="project-scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Game Table</h1>
+
+        <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="primary-nav">
+            Menu
+        </button>
+
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="project-index.html" aria-current="page">Home</a></li>
+                <li><a href="board.html">Board Games</a></li>
+                <li><a href="card.html">Card Games</a></li>
+                <li><a href="ttrpg.html">TTRPGs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <div class="welcome-content">
+                <h2>Welcome to The Game Table!</h2>
+                <p>
+                    Discover new games, explore different ways to play, and find your next favorite tabletop adventure!
+                    Whether you enjoy the strategy of board games, the competition of card games, or the creativity of
+                    tabletop roleplaying games, The Game Table has something for everyone. Explore our game collections,
+                    learn what makes each game unique, and find something fun to bring to your next game night. Whether
+                    you're a beginner or a longtime player, there's always something new to discover!
+                </p>
+                <a href="board.html" class="button">Get Started</a>
+            </div>
+
+            <div class="featured-game">
+                <h3>Featured Game</h3>
+                <p>
+                    <img src="project-images/catan.webp" alt="Catan board game box" loading="lazy">
+                </p>
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>Explore Game Categories</h2>
+
+            <div class="category-cards">
+
+                <article class="category-card">
+                    <img src="project-images/boardgames.webp" alt="Board Game">
+                    <h3>Board Games</h3>
+                    <p>Explore games that use boards, pieces, dice, and strategy
+                        to create fun challenges for players.</p>
+                    <a href="board.html" class="button">Explore</a>
+                </article>
+
+                <article class="category-card">
+                    <img src="project-images/cards.webp" alt="Card Game">
+                    <h3>Card Games</h3>
+                    <p>Discover games that use cards, from matching and collecting
+                        to competing against other players.</p>
+                    <a href="card.html" class="button">Explore</a>
+                </article>
+
+                <article class="category-card">
+                    <img src="project-images/ttrpg.webp" alt="TTRPG">
+                    <h3>Tabletop Roleplaying Games</h3>
+                    <p>Create characters, explore imaginary worlds, and work
+                        together to experience exciting adventures.</p>
+                    <a href="ttrpg.html" class="button">Explore</a>
+                </article>
+            </div>
+
+            <section class="suggestion-section">
+                <h2>Suggest a Game!</h2>
+                <p>
+                    Know a great game we haven't featured yet?
+                    Let us know! We'd love to hear your suggestions.
+                </p>
+
+                <form id="suggestion-form">
+
+                    <label for="visitor-name">Your Name:</label>
+                    <input type="text" id="visitor-name" name="visitor-name" required>
+
+                    <label for="game-name">Game Name:</label>
+                    <input type="text" id="game-name" name="game-name" required>
+
+                    <label for="game-category">Game Category:</label>
+                    <select id="game-category" name="game-category" required>
+                        <option value="" disabled selected>Select a Category</option>
+                        <option value="board">Board Game</option>
+                        <option value="card">Card Game</option>
+                        <option value="ttrpg">Tabletop Roleplaying Game</option>
+                    </select>
+
+                    <label for="reason">Why do you recommend this game?</label>
+                    <textarea id="reason" name="reason" rows="4" required></textarea>
+
+                    <button type="submit">Suggest Game</button>
+
+                </form>
+            </section>
+
+            <section class="favorites">
+                <h2>Your Favorite Games</h2>
+                <p>Games you choose as favorites will appear here.</p>
+                <ul id="favorite-list">
+                </ul>
+            </section>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span>
+            Thomas Hansel | Kansas
+        </p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

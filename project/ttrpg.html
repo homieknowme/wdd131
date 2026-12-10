@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore TTRPGs at The Game Table.">
+    <link rel="icon" href="project-images/project.ico" type="image/x-icon">
+    <meta name="author" content="Thomas Hansel">
+    <title>The Game Table | TTRPGs</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="project-styles/project.css">
+    <script src="project-scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Game Table</h1>
+
+        <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="primary-nav">
+            Menu
+        </button>
+
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="project-index.html">Home</a></li>
+                <li><a href="board.html">Board Games</a></li>
+                <li><a href="card.html">Card Games</a></li>
+                <li><a href="ttrpg.html" aria-current="page">TTRPGs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome category-welcome">
+            <div class="welcome-content">
+                <h2>Welcome to Tabletop Roleplaying Games!</h2>
+                <p>
+                    Tabletop roleplaying games allow players to create
+                    characters and work together to tell stories through
+                    imagination and creativity. Players take on the roles
+                    of their characters, make decisions, and participate
+                    in adventures guided by a set of rules. A game master
+                    often helps guide the story and describes the world
+                    around the players. These games encourage teamwork,
+                    problem-solving, and creativity.
+                </p>
+            </div>
+        </section>
+
+        <section class="game-section">
+            <h2>Explore Tabletop Roleplaying Games</h2>
+
+            <div class="game-grid">
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/dnd.webp" alt="Dungeons & Dragons character sheet"
+                            loading="lazy"></div>
+                    <div class="game-info">
+                        <h3>Dungeons & Dragons (D&D)</h3>
+                        <p>
+                            Create your own character and join a group of adventurers
+                            exploring fantasy worlds. Work together to complete quests,
+                            solve problems, battle monsters, and create your own story
+                            guided by a Dungeon Master.
+                        </p>
+                        <p><strong>Players:</strong> 3–6 +1</p>
+                        <p><strong>Playtime:</strong> Extended</p>
+                        <button class="favorite-button" data-game="D&D">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/pathfinder.webp" alt="Pathfinder Manuals"
+                            loading="lazy"></div>
+                    <div class="game-info">
+                        <h3>Pathfinder</h3>
+                        <p>
+                            Build unique characters and explore a fantasy world filled
+                            with dangerous creatures, exciting adventures, and difficult
+                            challenges. Work with other players and use teamwork and
+                            strategy to overcome obstacles.
+                        </p>
+                        <p><strong>Players:</strong> 3–5 +1</p>
+                        <p><strong>Playtime:</strong> Extended</p>
+                        <button class="favorite-button" data-game="Pathfinder">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/callofcthulhu.webp"
+                            alt="Call of Cthulhu starter set" loading="lazy"></div>
+                    <div class="game-info">
+                        <h3>Call of Cthulhu</h3>
+                        </h3>
+                        <p>
+                            Become an investigator exploring strange mysteries and
+                            uncovering terrifying secrets. Work together to solve
+                            puzzles, investigate unusual events, and face supernatural
+                            dangers in a world filled with mystery and horror.
+                        </p>
+                        <p><strong>Players:</strong> 3–4 +1</p>
+                        <p><strong>Playtime:</strong> Extended</p>
+                        <button class="favorite-button" data-game="Call of Cthulhu">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section class="favorites">
+            <h2>Your Favorite Games</h2>
+            <p>Games you choose as favorites will appear here.</p>
+            <ul id="favorite-list">
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span>
+            Thomas Hansel | Kansas
+        </p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

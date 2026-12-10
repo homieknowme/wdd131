@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore board games at The Game Table.">
+    <link rel="icon" href="project-images/project.ico" type="image/x-icon">
+    <meta name="author" content="Thomas Hansel">
+    <title>The Game Table | Board Games</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="project-styles/project.css">
+    <script src="project-scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Game Table</h1>
+
+        <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="primary-nav">
+            Menu
+        </button>
+
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="project-index.html">Home</a></li>
+                <li><a href="board.html" aria-current="page">Board Games</a></li>
+                <li><a href="card.html">Card Games</a></li>
+                <li><a href="ttrpg.html">TTRPGs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome category-welcome">
+            <div class="welcome-content">
+                <h2>Welcome to Board Games!</h2>
+                <p>
+                    Board games are played using a variety of components
+                    such as boards, pieces, tiles, and dice. Players follow
+                    a set of rules to complete objectives, develop
+                    strategies, compete against one another, or work
+                    together as a team. Board games come in many different
+                    styles, making them enjoyable for all kinds of players.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="game-section">
+            <h2>Explore Board Games</h2>
+
+            <div class="game-grid">
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/catanb.webp" alt="Catan board game box"
+                            loading="lazy">
+                    </div>
+                    <div class="game-info">
+                        <h3>Catan</h3>
+                        <p>
+                            Gather resources, trade with other players, and build
+                            roads and settlements. Compete to become the most
+                            successful settler on the island.
+                        </p>
+                        <p><strong>Players:</strong> 3–4</p>
+                        <p><strong>Playtime:</strong> Moderate</p>
+                        <button class="favorite-button" data-game="Catan">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/life.webp" alt="Game of Life board game box"
+                            loading="lazy">
+                    </div>
+                    <div class="game-info">
+                        <h3>Game of Life</h3>
+                        <p>
+                            Travel through different stages of life as you make choices
+                            about careers, family, and money. Spin the wheel, move along
+                            the board, and see where life's decisions take you. The
+                            player with the most money at the end wins!
+                        </p>
+                        <p><strong>Players:</strong> 2–6</p>
+                        <p><strong>Playtime:</strong> Moderate</p>
+                        <button class="favorite-button" data-game="Game of Life">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-image"><img src="project-images/codenames.webp" alt="Codenames board game box"
+                            loading="lazy">
+                    </div>
+                    <div class="game-info">
+                        <h3>Codenames</h3>
+                        <p>
+                            Work with your team to identify secret agents using
+                            one-word clues. Communicate carefully to find your
+                            team's words before the opposing team.
+                        </p>
+                        <p><strong>Players:</strong> 2–8+</p>
+                        <p><strong>Playtime:</strong> Quick</p>
+                        <button class="favorite-button" data-game="Codenames">
+                            Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section class="favorites">
+            <h2>Your Favorite Games</h2>
+            <p>Games you choose as favorites will appear here.</p>
+            <ul id="favorite-list">
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span>
+            Thomas Hansel | Kansas
+        </p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>
